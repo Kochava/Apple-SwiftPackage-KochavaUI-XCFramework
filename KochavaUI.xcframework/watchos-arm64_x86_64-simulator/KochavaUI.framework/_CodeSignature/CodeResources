@@ -14,11 +14,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		qG9GO+iHpv+ZTpxLJLwqkbqQvCA=
+		RoMJBstlL4Em1RwuyVRO0nQHH48=
 		</data>
 		<key>Modules/KochavaUI.swiftmodule/arm64-apple-watchos-simulator.abi.json</key>
 		<data>
-		MRyie6eY1awRk5J/Ux/rpGOfXHI=
+		tThnsKKKJyKW9H4R0w7OVSrqwys=
 		</data>
 		<key>Modules/KochavaUI.swiftmodule/arm64-apple-watchos-simulator.private.swiftinterface</key>
 		<data>
@@ -34,7 +34,7 @@
 		</data>
 		<key>Modules/KochavaUI.swiftmodule/x86_64-apple-watchos-simulator.abi.json</key>
 		<data>
-		MRyie6eY1awRk5J/Ux/rpGOfXHI=
+		tThnsKKKJyKW9H4R0w7OVSrqwys=
 		</data>
 		<key>Modules/KochavaUI.swiftmodule/x86_64-apple-watchos-simulator.private.swiftinterface</key>
 		<data>
@@ -77,7 +77,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			hNhCFgtrVEaUrA/hUUQl4wd7X93Ip1+7OzqJd4qZWs4=
+			BuSBLQ9grCi9aCk5d3Atr04fKESmQhW+UaIy0aXQlVc=
 			</data>
 		</dict>
 		<key>Modules/KochavaUI.swiftmodule/arm64-apple-watchos-simulator.private.swiftinterface</key>
@@ -105,7 +105,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			hNhCFgtrVEaUrA/hUUQl4wd7X93Ip1+7OzqJd4qZWs4=
+			BuSBLQ9grCi9aCk5d3Atr04fKESmQhW+UaIy0aXQlVc=
 			</data>
 		</dict>
 		<key>Modules/KochavaUI.swiftmodule/x86_64-apple-watchos-simulator.private.swiftinterface</key>

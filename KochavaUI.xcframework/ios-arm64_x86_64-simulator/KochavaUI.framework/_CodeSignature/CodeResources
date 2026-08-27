@@ -14,11 +14,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		dKctEfNiBKDvq/MxfmGBO8AZIwY=
+		R3jzeiTxdeUrO92PEpUVi1Jybl8=
 		</data>
 		<key>Modules/KochavaUI.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		E+E++f0lrSpHYdNzpI/3uupcbfE=
+		NDl+hpRRxXvaLUGeZ50LQcpUOqo=
 		</data>
 		<key>Modules/KochavaUI.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -34,7 +34,7 @@
 		</data>
 		<key>Modules/KochavaUI.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		E+E++f0lrSpHYdNzpI/3uupcbfE=
+		NDl+hpRRxXvaLUGeZ50LQcpUOqo=
 		</data>
 		<key>Modules/KochavaUI.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -77,7 +77,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			2GizmXVzTeOJm4Y80N5Fz6j1Doo56c1FTe3OOfhXqsI=
+			Topq6+KHMpcStgT7Da+ZpUB/QxI1LcbjKDtkXcX33jk=
 			</data>
 		</dict>
 		<key>Modules/KochavaUI.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -105,7 +105,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			2GizmXVzTeOJm4Y80N5Fz6j1Doo56c1FTe3OOfhXqsI=
+			Topq6+KHMpcStgT7Da+ZpUB/QxI1LcbjKDtkXcX33jk=
 			</data>
 		</dict>
 		<key>Modules/KochavaUI.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
