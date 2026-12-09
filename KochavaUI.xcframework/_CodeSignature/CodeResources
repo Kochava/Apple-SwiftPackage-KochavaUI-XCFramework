@@ -14,15 +14,15 @@
 		</data>
 		<key>ios-arm64/KochavaUI.framework/Info.plist</key>
 		<data>
-		jsqYjURlB9eMH/z4gcJEVgrnRu4=
+		82n5DByLIPxYpXGxrg5T2t8i0jM=
 		</data>
 		<key>ios-arm64/KochavaUI.framework/KochavaUI</key>
 		<data>
-		z7jOILgJtchwO6yMUuQb2cnd+gA=
+		rRJzjP9I2Pt1rqwY1ZfMYJJiOnY=
 		</data>
 		<key>ios-arm64/KochavaUI.framework/Modules/KochavaUI.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		NDl+hpRRxXvaLUGeZ50LQcpUOqo=
+		c9PquEYCnNqQ9XLxg0sHHVTI2vU=
 		</data>
 		<key>ios-arm64/KochavaUI.framework/Modules/KochavaUI.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -46,15 +46,15 @@
 		</data>
 		<key>ios-arm64/KochavaUI.framework/_CodeSignature/CodeResources</key>
 		<data>
-		KQ5XG9QqQqDwy4MNI+4JRbFRcWY=
+		dGvzvJXUlgjjGZKvreQ/kPp5DGM=
 		</data>
 		<key>ios-arm64/dSYMs/KochavaUI.framework.dSYM/Contents/Info.plist</key>
 		<data>
-		1kX1fQ7FzlLfRcaQnaNfuoZzXQ0=
+		AYDZgpOYBUm2/gJ89wEZl4WPvk4=
 		</data>
 		<key>ios-arm64/dSYMs/KochavaUI.framework.dSYM/Contents/Resources/DWARF/KochavaUI</key>
 		<data>
-		udjKFN2muBiDtZNQVWdCBtdYJj8=
+		yI5BxGYWdkt9Y2MReMcmFU/QNZ8=
 		</data>
 		<key>ios-arm64/dSYMs/KochavaUI.framework.dSYM/Contents/Resources/Relocations/aarch64/KochavaUI.yml</key>
 		<data>
@@ -62,7 +62,7 @@
 		</data>
 		<key>ios-arm64/dSYMs/KochavaUI.framework.dSYM/Contents/Resources/Swift/aarch64/KochavaNetworking.swiftinterface</key>
 		<data>
-		ux5GYTmYXCQNb7TRd62X7H/0Hcc=
+		wKxFBhddlF79Sjr6pv71NOSE1BI=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/KochavaUI.framework/Versions/A/Headers/KochavaUI-Swift.h</key>
 		<data>
@@ -74,11 +74,11 @@
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/KochavaUI.framework/Versions/A/KochavaUI</key>
 		<data>
-		AUkNwu9lDx88PcVoxc/29gcBBJc=
+		R87SmFirs37+IO1ZkKzYaXlgRkw=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/KochavaUI.framework/Versions/A/Modules/KochavaUI.swiftmodule/arm64-apple-ios-macabi.abi.json</key>
 		<data>
-		NDl+hpRRxXvaLUGeZ50LQcpUOqo=
+		c9PquEYCnNqQ9XLxg0sHHVTI2vU=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/KochavaUI.framework/Versions/A/Modules/KochavaUI.swiftmodule/arm64-apple-ios-macabi.private.swiftinterface</key>
 		<data>
@@ -94,7 +94,7 @@
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/KochavaUI.framework/Versions/A/Modules/KochavaUI.swiftmodule/x86_64-apple-ios-macabi.abi.json</key>
 		<data>
-		NDl+hpRRxXvaLUGeZ50LQcpUOqo=
+		c9PquEYCnNqQ9XLxg0sHHVTI2vU=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/KochavaUI.framework/Versions/A/Modules/KochavaUI.swiftmodule/x86_64-apple-ios-macabi.private.swiftinterface</key>
 		<data>
@@ -114,7 +114,7 @@
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/KochavaUI.framework/Versions/A/Resources/Info.plist</key>
 		<data>
-		hDG2glz2wCd3M9p1NJQLuJYPhMM=
+		5dFjX0yoLbf0gM/QTuHzEE6BD2I=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/KochavaUI.framework/Versions/A/Resources/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -122,7 +122,7 @@
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/KochavaUI.framework/Versions/A/_CodeSignature/CodeResources</key>
 		<data>
-		3mbYlXigePFiXOtgFiyCRXg1uzE=
+		5B7E+YNrCo16/IKUaciceUZ+vXI=
 		</data>
 		<key>ios-arm64_x86_64-simulator/KochavaUI.framework/Headers/KochavaUI-Swift.h</key>
 		<data>
@@ -134,15 +134,15 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/KochavaUI.framework/Info.plist</key>
 		<data>
-		R3jzeiTxdeUrO92PEpUVi1Jybl8=
+		jUn7fdLMgmQDYuPuSMluL/3zIhA=
 		</data>
 		<key>ios-arm64_x86_64-simulator/KochavaUI.framework/KochavaUI</key>
 		<data>
-		MAsYK80oi4ckfhx107ouOvyGwho=
+		g9x1HQy7ArtdUiqed7e4lHoQS8E=
 		</data>
 		<key>ios-arm64_x86_64-simulator/KochavaUI.framework/Modules/KochavaUI.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		NDl+hpRRxXvaLUGeZ50LQcpUOqo=
+		c9PquEYCnNqQ9XLxg0sHHVTI2vU=
 		</data>
 		<key>ios-arm64_x86_64-simulator/KochavaUI.framework/Modules/KochavaUI.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -158,7 +158,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/KochavaUI.framework/Modules/KochavaUI.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		NDl+hpRRxXvaLUGeZ50LQcpUOqo=
+		c9PquEYCnNqQ9XLxg0sHHVTI2vU=
 		</data>
 		<key>ios-arm64_x86_64-simulator/KochavaUI.framework/Modules/KochavaUI.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -182,15 +182,15 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/KochavaUI.framework/_CodeSignature/CodeResources</key>
 		<data>
-		Xj7qTYTMZFBlXOhpozuocuySDio=
+		qmP0a58HaQRVE3FpRB9rCD/LFFs=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/KochavaUI.framework.dSYM/Contents/Info.plist</key>
 		<data>
-		1kX1fQ7FzlLfRcaQnaNfuoZzXQ0=
+		AYDZgpOYBUm2/gJ89wEZl4WPvk4=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/KochavaUI.framework.dSYM/Contents/Resources/DWARF/KochavaUI</key>
 		<data>
-		YloCuOU9gFbYBmR2pa0ACieIcQo=
+		RGnlcLXHqXpdX8MsqvYMmxL2Tpg=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/KochavaUI.framework.dSYM/Contents/Resources/Relocations/aarch64/KochavaUI.yml</key>
 		<data>
@@ -202,11 +202,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/KochavaUI.framework.dSYM/Contents/Resources/Swift/aarch64/KochavaNetworking.swiftinterface</key>
 		<data>
-		ilETUJVQ8efzSFpHzseplZQvc2E=
+		QsKW5kfq6ISKHtYKq8vpzMaH6hc=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/KochavaUI.framework.dSYM/Contents/Resources/Swift/x86_64/KochavaNetworking.swiftinterface</key>
 		<data>
-		Bk8Q45FYOYioAvg1txltAEYh3B8=
+		eXdY+/vSxVRkmOm842AOyQIP73Q=
 		</data>
 		<key>macos-arm64_x86_64/KochavaUI.framework/Versions/A/Headers/KochavaUI-Swift.h</key>
 		<data>
@@ -218,11 +218,11 @@
 		</data>
 		<key>macos-arm64_x86_64/KochavaUI.framework/Versions/A/KochavaUI</key>
 		<data>
-		VMqIMYZNP+uKykLf4wD+2PugegY=
+		fE8wL7Nb28w+ena5ncxx3pCG214=
 		</data>
 		<key>macos-arm64_x86_64/KochavaUI.framework/Versions/A/Modules/KochavaUI.swiftmodule/arm64-apple-macos.abi.json</key>
 		<data>
-		0DKDPHUr28Z2QPffSTYVgJ1sYmQ=
+		wbXdDRgTPMwef1iR4Rp2nkopSKk=
 		</data>
 		<key>macos-arm64_x86_64/KochavaUI.framework/Versions/A/Modules/KochavaUI.swiftmodule/arm64-apple-macos.private.swiftinterface</key>
 		<data>
@@ -238,7 +238,7 @@
 		</data>
 		<key>macos-arm64_x86_64/KochavaUI.framework/Versions/A/Modules/KochavaUI.swiftmodule/x86_64-apple-macos.abi.json</key>
 		<data>
-		0DKDPHUr28Z2QPffSTYVgJ1sYmQ=
+		wbXdDRgTPMwef1iR4Rp2nkopSKk=
 		</data>
 		<key>macos-arm64_x86_64/KochavaUI.framework/Versions/A/Modules/KochavaUI.swiftmodule/x86_64-apple-macos.private.swiftinterface</key>
 		<data>
@@ -258,7 +258,7 @@
 		</data>
 		<key>macos-arm64_x86_64/KochavaUI.framework/Versions/A/Resources/Info.plist</key>
 		<data>
-		akSTty+72Ewo9lgpJnvQNDQX8Bs=
+		mTso2wASNZcpJ41fQzQ1EZtgEeE=
 		</data>
 		<key>macos-arm64_x86_64/KochavaUI.framework/Versions/A/Resources/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -266,7 +266,7 @@
 		</data>
 		<key>macos-arm64_x86_64/KochavaUI.framework/Versions/A/_CodeSignature/CodeResources</key>
 		<data>
-		eJndXu5rXZlaskTxF3z/9SSBZfw=
+		rMglXaP1r0VM5hS92TO4RQsJs7I=
 		</data>
 		<key>tvos-arm64/KochavaUI.framework/Headers/KochavaUI-Swift.h</key>
 		<data>
@@ -278,15 +278,15 @@
 		</data>
 		<key>tvos-arm64/KochavaUI.framework/Info.plist</key>
 		<data>
-		BvkBL8lMPBVZQO51yysTGxgx9X0=
+		MaB4Iob+/DKO4JmO+ML51LeSBaQ=
 		</data>
 		<key>tvos-arm64/KochavaUI.framework/KochavaUI</key>
 		<data>
-		evb93WBbGyX6t8oXM7pUUGiD5Ow=
+		9k5RPtHXjsgCJXq7WHTyiQ8cG+g=
 		</data>
 		<key>tvos-arm64/KochavaUI.framework/Modules/KochavaUI.swiftmodule/arm64-apple-tvos.abi.json</key>
 		<data>
-		NDl+hpRRxXvaLUGeZ50LQcpUOqo=
+		c9PquEYCnNqQ9XLxg0sHHVTI2vU=
 		</data>
 		<key>tvos-arm64/KochavaUI.framework/Modules/KochavaUI.swiftmodule/arm64-apple-tvos.private.swiftinterface</key>
 		<data>
@@ -310,7 +310,7 @@
 		</data>
 		<key>tvos-arm64/KochavaUI.framework/_CodeSignature/CodeResources</key>
 		<data>
-		1DtSLZBhD2U2Y7XsS4NPPTey0s0=
+		Z9/SWBbMXeh3f008vwWtzK141Q4=
 		</data>
 		<key>tvos-arm64_x86_64-simulator/KochavaUI.framework/Headers/KochavaUI-Swift.h</key>
 		<data>
@@ -322,15 +322,15 @@
 		</data>
 		<key>tvos-arm64_x86_64-simulator/KochavaUI.framework/Info.plist</key>
 		<data>
-		EvDv3X5364ACo316EfO2WD5vQiQ=
+		lvOB/Z6dwOzERPlXxJJHcOUE0o8=
 		</data>
 		<key>tvos-arm64_x86_64-simulator/KochavaUI.framework/KochavaUI</key>
 		<data>
-		jLy20DvleshEmL6r5HiXrDX3NbI=
+		B/1a3EtwKbDlABSkPeKa6zdSsMw=
 		</data>
 		<key>tvos-arm64_x86_64-simulator/KochavaUI.framework/Modules/KochavaUI.swiftmodule/arm64-apple-tvos-simulator.abi.json</key>
 		<data>
-		NDl+hpRRxXvaLUGeZ50LQcpUOqo=
+		c9PquEYCnNqQ9XLxg0sHHVTI2vU=
 		</data>
 		<key>tvos-arm64_x86_64-simulator/KochavaUI.framework/Modules/KochavaUI.swiftmodule/arm64-apple-tvos-simulator.private.swiftinterface</key>
 		<data>
@@ -346,7 +346,7 @@
 		</data>
 		<key>tvos-arm64_x86_64-simulator/KochavaUI.framework/Modules/KochavaUI.swiftmodule/x86_64-apple-tvos-simulator.abi.json</key>
 		<data>
-		NDl+hpRRxXvaLUGeZ50LQcpUOqo=
+		c9PquEYCnNqQ9XLxg0sHHVTI2vU=
 		</data>
 		<key>tvos-arm64_x86_64-simulator/KochavaUI.framework/Modules/KochavaUI.swiftmodule/x86_64-apple-tvos-simulator.private.swiftinterface</key>
 		<data>
@@ -370,7 +370,7 @@
 		</data>
 		<key>tvos-arm64_x86_64-simulator/KochavaUI.framework/_CodeSignature/CodeResources</key>
 		<data>
-		X+G2yfSEYNSQkIzXhvgfXVVqGAo=
+		Z+tXR4LNKoV7N3KRPbDAP7W0qdQ=
 		</data>
 		<key>watchos-arm64_arm64_32/KochavaUI.framework/Headers/KochavaUI-Swift.h</key>
 		<data>
@@ -382,15 +382,15 @@
 		</data>
 		<key>watchos-arm64_arm64_32/KochavaUI.framework/Info.plist</key>
 		<data>
-		Blp6xSVPJ2VNuG4pAKc0P/u/tZw=
+		o8zORuGw2JrRVTUHDFOFgKfSnHg=
 		</data>
 		<key>watchos-arm64_arm64_32/KochavaUI.framework/KochavaUI</key>
 		<data>
-		AZef7Dsd1m2gb3Q+kCk0h2Ru/uo=
+		IV8Qi8PhYuM31ehr3Pb1kqS2E+w=
 		</data>
 		<key>watchos-arm64_arm64_32/KochavaUI.framework/Modules/KochavaUI.swiftmodule/arm64-apple-watchos.abi.json</key>
 		<data>
-		tThnsKKKJyKW9H4R0w7OVSrqwys=
+		1lhLOUfradHDjVU+gTOp/HQ73Zo=
 		</data>
 		<key>watchos-arm64_arm64_32/KochavaUI.framework/Modules/KochavaUI.swiftmodule/arm64-apple-watchos.private.swiftinterface</key>
 		<data>
@@ -406,7 +406,7 @@
 		</data>
 		<key>watchos-arm64_arm64_32/KochavaUI.framework/Modules/KochavaUI.swiftmodule/arm64_32-apple-watchos.abi.json</key>
 		<data>
-		BMX/6d/Mzfidy7XNi3z6jRLcGXA=
+		J/MXFD5ilIp3wLC0CgJTInBEsZ8=
 		</data>
 		<key>watchos-arm64_arm64_32/KochavaUI.framework/Modules/KochavaUI.swiftmodule/arm64_32-apple-watchos.private.swiftinterface</key>
 		<data>
@@ -430,7 +430,7 @@
 		</data>
 		<key>watchos-arm64_arm64_32/KochavaUI.framework/_CodeSignature/CodeResources</key>
 		<data>
-		pF0rj4Qm/NY2YUlx4kmmiDof2h8=
+		fyR/gXK8JDQixZjEgaW7N5SrzOw=
 		</data>
 		<key>watchos-arm64_x86_64-simulator/KochavaUI.framework/Headers/KochavaUI-Swift.h</key>
 		<data>
@@ -442,15 +442,15 @@
 		</data>
 		<key>watchos-arm64_x86_64-simulator/KochavaUI.framework/Info.plist</key>
 		<data>
-		RoMJBstlL4Em1RwuyVRO0nQHH48=
+		OJAQ7NebN35kNhg0hY2C2QpzYLY=
 		</data>
 		<key>watchos-arm64_x86_64-simulator/KochavaUI.framework/KochavaUI</key>
 		<data>
-		PdXY8zjwQ4BvOtU8MEdW+JpJwUo=
+		pVW7z+GvOrabBXJxuXSNUSSji1w=
 		</data>
 		<key>watchos-arm64_x86_64-simulator/KochavaUI.framework/Modules/KochavaUI.swiftmodule/arm64-apple-watchos-simulator.abi.json</key>
 		<data>
-		tThnsKKKJyKW9H4R0w7OVSrqwys=
+		1lhLOUfradHDjVU+gTOp/HQ73Zo=
 		</data>
 		<key>watchos-arm64_x86_64-simulator/KochavaUI.framework/Modules/KochavaUI.swiftmodule/arm64-apple-watchos-simulator.private.swiftinterface</key>
 		<data>
@@ -466,7 +466,7 @@
 		</data>
 		<key>watchos-arm64_x86_64-simulator/KochavaUI.framework/Modules/KochavaUI.swiftmodule/x86_64-apple-watchos-simulator.abi.json</key>
 		<data>
-		tThnsKKKJyKW9H4R0w7OVSrqwys=
+		1lhLOUfradHDjVU+gTOp/HQ73Zo=
 		</data>
 		<key>watchos-arm64_x86_64-simulator/KochavaUI.framework/Modules/KochavaUI.swiftmodule/x86_64-apple-watchos-simulator.private.swiftinterface</key>
 		<data>
@@ -490,7 +490,7 @@
 		</data>
 		<key>watchos-arm64_x86_64-simulator/KochavaUI.framework/_CodeSignature/CodeResources</key>
 		<data>
-		ZufsaBoAFj41RJr6bQOLJlne7ys=
+		fm4EWP+rAmT5EQlEeuY4Eto0k+0=
 		</data>
 		<key>xros-arm64/KochavaUI.framework/Headers/KochavaUI-Swift.h</key>
 		<data>
@@ -502,15 +502,15 @@
 		</data>
 		<key>xros-arm64/KochavaUI.framework/Info.plist</key>
 		<data>
-		sik83q2AGRXfb4Gfa5z93wcEbEI=
+		PdmQdBfZVLBrJEHVwAFfPiZcrOU=
 		</data>
 		<key>xros-arm64/KochavaUI.framework/KochavaUI</key>
 		<data>
-		J+Ma/uGxy58eblL1aRhds4XEakk=
+		JEZxVqc/pwSeZUy+Etajex2Llac=
 		</data>
 		<key>xros-arm64/KochavaUI.framework/Modules/KochavaUI.swiftmodule/arm64-apple-xros.abi.json</key>
 		<data>
-		NDl+hpRRxXvaLUGeZ50LQcpUOqo=
+		c9PquEYCnNqQ9XLxg0sHHVTI2vU=
 		</data>
 		<key>xros-arm64/KochavaUI.framework/Modules/KochavaUI.swiftmodule/arm64-apple-xros.private.swiftinterface</key>
 		<data>
@@ -534,7 +534,7 @@
 		</data>
 		<key>xros-arm64/KochavaUI.framework/_CodeSignature/CodeResources</key>
 		<data>
-		mgGsnB7j1WmERl9T1H/JuW09TI0=
+		L0eMy+As3S23SslAMAVNwYD7GRY=
 		</data>
 		<key>xros-arm64_x86_64-simulator/KochavaUI.framework/Headers/KochavaUI-Swift.h</key>
 		<data>
@@ -546,15 +546,15 @@
 		</data>
 		<key>xros-arm64_x86_64-simulator/KochavaUI.framework/Info.plist</key>
 		<data>
-		C/pjyv6pMyLURq577FsD8TXJeqE=
+		Aiq/SRWr1SHjak6wDipdKLHmpAo=
 		</data>
 		<key>xros-arm64_x86_64-simulator/KochavaUI.framework/KochavaUI</key>
 		<data>
-		y8uEUPw5ZpSHSvOn/NaHCcN+2kY=
+		vZf+qCdhi01yqoFho+9kGl4G9sM=
 		</data>
 		<key>xros-arm64_x86_64-simulator/KochavaUI.framework/Modules/KochavaUI.swiftmodule/arm64-apple-xros-simulator.abi.json</key>
 		<data>
-		NDl+hpRRxXvaLUGeZ50LQcpUOqo=
+		c9PquEYCnNqQ9XLxg0sHHVTI2vU=
 		</data>
 		<key>xros-arm64_x86_64-simulator/KochavaUI.framework/Modules/KochavaUI.swiftmodule/arm64-apple-xros-simulator.private.swiftinterface</key>
 		<data>
@@ -570,7 +570,7 @@
 		</data>
 		<key>xros-arm64_x86_64-simulator/KochavaUI.framework/Modules/KochavaUI.swiftmodule/x86_64-apple-xros-simulator.abi.json</key>
 		<data>
-		NDl+hpRRxXvaLUGeZ50LQcpUOqo=
+		c9PquEYCnNqQ9XLxg0sHHVTI2vU=
 		</data>
 		<key>xros-arm64_x86_64-simulator/KochavaUI.framework/Modules/KochavaUI.swiftmodule/x86_64-apple-xros-simulator.private.swiftinterface</key>
 		<data>
@@ -594,7 +594,7 @@
 		</data>
 		<key>xros-arm64_x86_64-simulator/KochavaUI.framework/_CodeSignature/CodeResources</key>
 		<data>
-		IgqmuAVyghRoGQGJEJg07xyvuyk=
+		PRZptY8DmGRcXvjQFcu6/K6XVQc=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -617,21 +617,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			fCVNRoAZa3BeSt+g4vvXX0Ce9kAwkHd9aq+yYGUbHrs=
+			OyIbEwhbLI5R+7IIe3euMFtWhH80JdTKoc/MyT0ftg4=
 			</data>
 		</dict>
 		<key>ios-arm64/KochavaUI.framework/KochavaUI</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			7r2qM1wBfK0fF2CjDI2EBsjxpVLQiG6eTomfQQ/CBFs=
+			ZT/HH/0dlLEjDbA5zL1JsmIv1yYAwwlE8XfemdWZIh0=
 			</data>
 		</dict>
 		<key>ios-arm64/KochavaUI.framework/Modules/KochavaUI.swiftmodule/arm64-apple-ios.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Topq6+KHMpcStgT7Da+ZpUB/QxI1LcbjKDtkXcX33jk=
+			Thc+uOXXeIiSjogVqFXg1Nsw3Tvl4iLqcY8dsjjDCHQ=
 			</data>
 		</dict>
 		<key>ios-arm64/KochavaUI.framework/Modules/KochavaUI.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -673,21 +673,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			rOP0e/n05u2/55BVPPl5nXl1swdv/CixEO1GoSw9FdQ=
+			tBSAnxBtf+2DIy72De3T2JY16H5Xi9Veffci3RllriU=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/KochavaUI.framework.dSYM/Contents/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Y0DhHfvL9XtPz4LYqtGJZ9XvUZMlx0N2Zlb14xnRV8o=
+			lhOxtbeQZFSmxDAlqbtohIxO3Mstg7hwWxGdQB9zPvg=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/KochavaUI.framework.dSYM/Contents/Resources/DWARF/KochavaUI</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			RyE4YpzhAYSzzSZhqiLlqg34x4YUOtAOxGCekfVptL0=
+			Z7fqi0CdG9QtE0/AkdSc1ecmjXkmn6SjCkIc14EX6EE=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/KochavaUI.framework.dSYM/Contents/Resources/Relocations/aarch64/KochavaUI.yml</key>
@@ -701,7 +701,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			k9x+eaHblvkrNJD8DXtaj4K38baH5CcpHk5RdwGFBEM=
+			qDolEwNQ8JP/dj5dyQu7ZY2iju51NoeA2+QVGOKC/Ts=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/KochavaUI.framework/Headers</key>
@@ -742,14 +742,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			4L9vanvuUyLibtL3k+E7UbhytmcNN3u9UgIb4LML6Gs=
+			nGS4IktfxSlH3Z3dMfOgE7xSoH8JLhFaxwXbjNILWd0=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/KochavaUI.framework/Versions/A/Modules/KochavaUI.swiftmodule/arm64-apple-ios-macabi.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Topq6+KHMpcStgT7Da+ZpUB/QxI1LcbjKDtkXcX33jk=
+			Thc+uOXXeIiSjogVqFXg1Nsw3Tvl4iLqcY8dsjjDCHQ=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/KochavaUI.framework/Versions/A/Modules/KochavaUI.swiftmodule/arm64-apple-ios-macabi.private.swiftinterface</key>
@@ -777,7 +777,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Topq6+KHMpcStgT7Da+ZpUB/QxI1LcbjKDtkXcX33jk=
+			Thc+uOXXeIiSjogVqFXg1Nsw3Tvl4iLqcY8dsjjDCHQ=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/KochavaUI.framework/Versions/A/Modules/KochavaUI.swiftmodule/x86_64-apple-ios-macabi.private.swiftinterface</key>
@@ -812,7 +812,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			zRbAg1+GlUe9pwVoDhIpDfT0ih8hyTzri+kATwv/9t4=
+			9CNPe/mEIjEN6EKuR4E+CCycucqpHHP1qfobABXXre0=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/KochavaUI.framework/Versions/A/Resources/PrivacyInfo.xcprivacy</key>
@@ -826,7 +826,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			oFopWfgy0CZOQEGD1tho1XHX2rqkbLKIKfA4hJu2Loo=
+			5mCudnS68+T9GOazrL/lsSHACh03rrpFirar7H+PYe4=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/KochavaUI.framework/Versions/Current</key>
@@ -852,21 +852,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			pCcKwbdGfydjYS6dUCOe2qUeYtlTEuGZ1L6vd+1u5Rw=
+			Ivq5uApiuMsUoGAZfh2XdPPUNvoXPI1tTouNSLDQsLw=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/KochavaUI.framework/KochavaUI</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vfhjPAbZgnyQoBT9H6wTf2+Ju3RVUmf+StFtj42GRN8=
+			yk1zCs8QEJB08zokDm8+x7N6NUuB5sewUq5JMOmR7oI=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/KochavaUI.framework/Modules/KochavaUI.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Topq6+KHMpcStgT7Da+ZpUB/QxI1LcbjKDtkXcX33jk=
+			Thc+uOXXeIiSjogVqFXg1Nsw3Tvl4iLqcY8dsjjDCHQ=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/KochavaUI.framework/Modules/KochavaUI.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -894,7 +894,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Topq6+KHMpcStgT7Da+ZpUB/QxI1LcbjKDtkXcX33jk=
+			Thc+uOXXeIiSjogVqFXg1Nsw3Tvl4iLqcY8dsjjDCHQ=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/KochavaUI.framework/Modules/KochavaUI.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -936,21 +936,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			2tWTGxlb+Bz/3LqzefW2T9WBr8iDeINXjmmPsaX1dBM=
+			qX3NEZkszEXNT2x0e1XUsmqyWViIaBTR4+RO+cpjVj4=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/KochavaUI.framework.dSYM/Contents/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Y0DhHfvL9XtPz4LYqtGJZ9XvUZMlx0N2Zlb14xnRV8o=
+			lhOxtbeQZFSmxDAlqbtohIxO3Mstg7hwWxGdQB9zPvg=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/KochavaUI.framework.dSYM/Contents/Resources/DWARF/KochavaUI</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			QySq9NVQ31BzotCWOjw0g+UkkelKe4hQdA2uyMIVCBY=
+			vIb6gt8atG56hkWnCJ7ONa40H80coCMGcDj3SklFxYE=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/KochavaUI.framework.dSYM/Contents/Resources/Relocations/aarch64/KochavaUI.yml</key>
@@ -971,14 +971,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			RLfWnkRIFPV/1Y66P5qv96D/DlhW+c3whAIn+E30qHU=
+			0WtEY8Y7IGnwnEZdU3IwG0/hM8Bn1wOM4DT7TrEkmj4=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/KochavaUI.framework.dSYM/Contents/Resources/Swift/x86_64/KochavaNetworking.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2OPHFqkcqBxEejcteUGbbwN6j3tBLuVW9zVxLaYSz/8=
+			zswzT/mzMh2C+CWdA9XLdIx45xacQ5A2cMkge5pPyeI=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/KochavaUI.framework/Headers</key>
@@ -1019,14 +1019,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			z4iY5VHUv3Xl0A1HpMZ30Kb9+FM8DqQCxQmQ4kDsfNU=
+			e3iulAH5LK3mzYSVxEAoe6M8wlbINoU3OolkmJFDhMI=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/KochavaUI.framework/Versions/A/Modules/KochavaUI.swiftmodule/arm64-apple-macos.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			L218Yq4fuIdjUa+GW6rpb9ERSRfCElKVsOAWebHu+nw=
+			qmuIOnkBYzSPyHcc7AB4D8+3qT+/0/Ly6zh0z5biwCQ=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/KochavaUI.framework/Versions/A/Modules/KochavaUI.swiftmodule/arm64-apple-macos.private.swiftinterface</key>
@@ -1054,7 +1054,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			L218Yq4fuIdjUa+GW6rpb9ERSRfCElKVsOAWebHu+nw=
+			qmuIOnkBYzSPyHcc7AB4D8+3qT+/0/Ly6zh0z5biwCQ=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/KochavaUI.framework/Versions/A/Modules/KochavaUI.swiftmodule/x86_64-apple-macos.private.swiftinterface</key>
@@ -1089,7 +1089,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			6+wZUlPYsu8sSc3k3DHPsI8Sc33bwuPS/lGFkSGVJHo=
+			TR2HSA9mDs6t1Cs9Gn+3gA74saSLks+JUnrwS8yMVFM=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/KochavaUI.framework/Versions/A/Resources/PrivacyInfo.xcprivacy</key>
@@ -1103,7 +1103,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			rfo449DnfqNbCGG+daZhoNW2r/1XL9dWg9hGIiTPXvU=
+			cMjU+EeIr51INbxZEvMSGvILg9t307g1ol+GQKZfuOM=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/KochavaUI.framework/Versions/Current</key>
@@ -1129,21 +1129,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			l7ByXadGE0QL/PnEoD3cVv3lZOixU+rvJ9wKIW+KMpA=
+			m5MZ+dw+sZAApUznHq+LqEEpQ5i698SB5E306UiouDw=
 			</data>
 		</dict>
 		<key>tvos-arm64/KochavaUI.framework/KochavaUI</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			UaBfXXbnIwDpKZ2RBYFArnf6Uj9S7EkdzkxVuxkeB9w=
+			WoKbuqcSZGrV91jZA0rIAX6XLN5Ob59bBZsEumoLS6o=
 			</data>
 		</dict>
 		<key>tvos-arm64/KochavaUI.framework/Modules/KochavaUI.swiftmodule/arm64-apple-tvos.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Topq6+KHMpcStgT7Da+ZpUB/QxI1LcbjKDtkXcX33jk=
+			Thc+uOXXeIiSjogVqFXg1Nsw3Tvl4iLqcY8dsjjDCHQ=
 			</data>
 		</dict>
 		<key>tvos-arm64/KochavaUI.framework/Modules/KochavaUI.swiftmodule/arm64-apple-tvos.private.swiftinterface</key>
@@ -1185,7 +1185,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			K2QkuL7yitlwnVr0pxOZWiVlj2emZTfhP3wVlA+bb7E=
+			pX2dWi/YahfZ4wlyVq8FQaqPaf20y85VUIhIfdKJeXQ=
 			</data>
 		</dict>
 		<key>tvos-arm64_x86_64-simulator/KochavaUI.framework/Headers/KochavaUI-Swift.h</key>
@@ -1206,21 +1206,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			xpQ3BEBtQzG5RwI20BQ/L70/EQBKhNJsUetUBzbpra4=
+			lPq0ZGhvWZeMcQYDNM1o1cA2d5aWuzzYmQoLoKP19O4=
 			</data>
 		</dict>
 		<key>tvos-arm64_x86_64-simulator/KochavaUI.framework/KochavaUI</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			OxkRUXhh/8x3As5NmBajDAqzaKo+qO6dM8PBMaWpllI=
+			dNbGjwaGTVJ4ghgJtu28IlcBGrbkDwKc8Xhf7xRqu/k=
 			</data>
 		</dict>
 		<key>tvos-arm64_x86_64-simulator/KochavaUI.framework/Modules/KochavaUI.swiftmodule/arm64-apple-tvos-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Topq6+KHMpcStgT7Da+ZpUB/QxI1LcbjKDtkXcX33jk=
+			Thc+uOXXeIiSjogVqFXg1Nsw3Tvl4iLqcY8dsjjDCHQ=
 			</data>
 		</dict>
 		<key>tvos-arm64_x86_64-simulator/KochavaUI.framework/Modules/KochavaUI.swiftmodule/arm64-apple-tvos-simulator.private.swiftinterface</key>
@@ -1248,7 +1248,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Topq6+KHMpcStgT7Da+ZpUB/QxI1LcbjKDtkXcX33jk=
+			Thc+uOXXeIiSjogVqFXg1Nsw3Tvl4iLqcY8dsjjDCHQ=
 			</data>
 		</dict>
 		<key>tvos-arm64_x86_64-simulator/KochavaUI.framework/Modules/KochavaUI.swiftmodule/x86_64-apple-tvos-simulator.private.swiftinterface</key>
@@ -1290,7 +1290,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			EylSImyfV+AXxt4qKJfcyjjX562fcJS0ewwvFjPjZIE=
+			BFGnjjwFLmtUkzUjgMgWlgjyvUKVZY9pQLnfQD51IWA=
 			</data>
 		</dict>
 		<key>watchos-arm64_arm64_32/KochavaUI.framework/Headers/KochavaUI-Swift.h</key>
@@ -1311,21 +1311,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			6Xy8IORqvmvJSpl7J9m87GMdI2OEPdXXZon6/5gKIII=
+			EPqxvdNe4Naz6SEqNJRBIdDqt9c8mKJCmxaj9TR0pvM=
 			</data>
 		</dict>
 		<key>watchos-arm64_arm64_32/KochavaUI.framework/KochavaUI</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			giB7o0b5g9xER8AsEyqkNnXCUpg5bsUs0SWpV4Ktc1c=
+			5dnf1zqRyAB9BQ5YtNmGSAjruuMvsYton1emoDmWbPU=
 			</data>
 		</dict>
 		<key>watchos-arm64_arm64_32/KochavaUI.framework/Modules/KochavaUI.swiftmodule/arm64-apple-watchos.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			BuSBLQ9grCi9aCk5d3Atr04fKESmQhW+UaIy0aXQlVc=
+			wUwVzcbe0sLiV1ema/bwODxt90l4fe/u4aJIbp2T9KE=
 			</data>
 		</dict>
 		<key>watchos-arm64_arm64_32/KochavaUI.framework/Modules/KochavaUI.swiftmodule/arm64-apple-watchos.private.swiftinterface</key>
@@ -1353,7 +1353,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			opeUzb5p2YVDM6y5naTLnvcj2Fzgw0lxaEeHM20CRDk=
+			3/SlfBf3M6k5UfZb1Vm/xLfJkmvE2dEP2FI7ytAM6aE=
 			</data>
 		</dict>
 		<key>watchos-arm64_arm64_32/KochavaUI.framework/Modules/KochavaUI.swiftmodule/arm64_32-apple-watchos.private.swiftinterface</key>
@@ -1395,7 +1395,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			gYKFNTaEvQ/LI9UuH5eTWK/c6kvU2lJg+dLq2kRqmVE=
+			TecymIK+ZNNFFzDzDNa5+tTVR1RvkzwVHoBdsuABVQg=
 			</data>
 		</dict>
 		<key>watchos-arm64_x86_64-simulator/KochavaUI.framework/Headers/KochavaUI-Swift.h</key>
@@ -1416,21 +1416,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			fhtICLLGDf347/+zHknRQiLtFvivy+IC3YPR6jk0T/w=
+			knO2OxwuSr5qf+1UizJnoJ9d2r5/Rt4BGGw1DewHA0c=
 			</data>
 		</dict>
 		<key>watchos-arm64_x86_64-simulator/KochavaUI.framework/KochavaUI</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			QJD5HvN1jzo4KVFsK2D3OcLJQBQ/2T3mc8hoP6zFE/M=
+			OyXvBJ8DdwDPYnh5uQbvxxWiQfCH3a/kj8E+MwuBQ/Q=
 			</data>
 		</dict>
 		<key>watchos-arm64_x86_64-simulator/KochavaUI.framework/Modules/KochavaUI.swiftmodule/arm64-apple-watchos-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			BuSBLQ9grCi9aCk5d3Atr04fKESmQhW+UaIy0aXQlVc=
+			wUwVzcbe0sLiV1ema/bwODxt90l4fe/u4aJIbp2T9KE=
 			</data>
 		</dict>
 		<key>watchos-arm64_x86_64-simulator/KochavaUI.framework/Modules/KochavaUI.swiftmodule/arm64-apple-watchos-simulator.private.swiftinterface</key>
@@ -1458,7 +1458,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			BuSBLQ9grCi9aCk5d3Atr04fKESmQhW+UaIy0aXQlVc=
+			wUwVzcbe0sLiV1ema/bwODxt90l4fe/u4aJIbp2T9KE=
 			</data>
 		</dict>
 		<key>watchos-arm64_x86_64-simulator/KochavaUI.framework/Modules/KochavaUI.swiftmodule/x86_64-apple-watchos-simulator.private.swiftinterface</key>
@@ -1500,7 +1500,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			iYis/Pm3mWG8rJRqnJXlJKUu0PNlyP35NbBmwLnl3Sc=
+			KQOFjmwdfHsx+ce+gbI6IMnu66cgpOZDD0++zBraSyY=
 			</data>
 		</dict>
 		<key>xros-arm64/KochavaUI.framework/Headers/KochavaUI-Swift.h</key>
@@ -1521,21 +1521,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			sQoCMzkJxjzMQrLUt4jw4aQo5bLeqWsR6NYlNS4yUx8=
+			2v8RzYkx6uV+AyYaeiF2nBp4XDofjwuN9Iz2LkFpu08=
 			</data>
 		</dict>
 		<key>xros-arm64/KochavaUI.framework/KochavaUI</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			xCwoCAEq4WMdr8nvOawE9x5bhwiUhFZGNQdvP5Kz0ns=
+			w01ewNATRS40/KTcGokxq789BoZYpXLGme1WG7HGgwo=
 			</data>
 		</dict>
 		<key>xros-arm64/KochavaUI.framework/Modules/KochavaUI.swiftmodule/arm64-apple-xros.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Topq6+KHMpcStgT7Da+ZpUB/QxI1LcbjKDtkXcX33jk=
+			Thc+uOXXeIiSjogVqFXg1Nsw3Tvl4iLqcY8dsjjDCHQ=
 			</data>
 		</dict>
 		<key>xros-arm64/KochavaUI.framework/Modules/KochavaUI.swiftmodule/arm64-apple-xros.private.swiftinterface</key>
@@ -1577,7 +1577,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			OxRnTiitFj3eygzy7+64iPMbUowCn7+ooY8iFksccmg=
+			9BEuq3BF5JJXYS8B/EyJyzLK4FBlXFrOH1GMco6RNfg=
 			</data>
 		</dict>
 		<key>xros-arm64_x86_64-simulator/KochavaUI.framework/Headers/KochavaUI-Swift.h</key>
@@ -1598,21 +1598,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			JjFpZZJtgP8T2Z8SoHLmRrYtZyVz1IjJQVdONLVjTaA=
+			5cRtLH60GxPBFsc6zUHipbqe8bqhYnKSPEWFEoatkrc=
 			</data>
 		</dict>
 		<key>xros-arm64_x86_64-simulator/KochavaUI.framework/KochavaUI</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			4WTRg5oxb//vbAswPVW/psuRykeW9EL0Yx+sRqXY3Mk=
+			tWYUrR6RjusMNaSM9624q0nEjh4dN8+r7mo60iNYb14=
 			</data>
 		</dict>
 		<key>xros-arm64_x86_64-simulator/KochavaUI.framework/Modules/KochavaUI.swiftmodule/arm64-apple-xros-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Topq6+KHMpcStgT7Da+ZpUB/QxI1LcbjKDtkXcX33jk=
+			Thc+uOXXeIiSjogVqFXg1Nsw3Tvl4iLqcY8dsjjDCHQ=
 			</data>
 		</dict>
 		<key>xros-arm64_x86_64-simulator/KochavaUI.framework/Modules/KochavaUI.swiftmodule/arm64-apple-xros-simulator.private.swiftinterface</key>
@@ -1640,7 +1640,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Topq6+KHMpcStgT7Da+ZpUB/QxI1LcbjKDtkXcX33jk=
+			Thc+uOXXeIiSjogVqFXg1Nsw3Tvl4iLqcY8dsjjDCHQ=
 			</data>
 		</dict>
 		<key>xros-arm64_x86_64-simulator/KochavaUI.framework/Modules/KochavaUI.swiftmodule/x86_64-apple-xros-simulator.private.swiftinterface</key>
@@ -1682,7 +1682,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			onTioHNb9iYr1alrrBB1NGmO2J92r3j9p5RXN4K707s=
+			BvBM9tQXZLqPZ3YE5g1ygl1LbTd7BsDnRDWpZ0Mguyg=
 			</data>
 		</dict>
 	</dict>
